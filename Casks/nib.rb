@@ -1,12 +1,13 @@
 cask "nib" do
-  version "0.1.1"
-  sha256 "142b4704ab23ebacd15c2b535961157ce17c17ac32749ea6d9ad1a3fbe339885"
+  version "0.2.0"
+  sha256 "1c63202a4d9d46f2fdf7c6cc3155a364bdd3ca6aac618bab9b2581e75c255c09"
 
   url "https://github.com/alshimo/Nib/releases/download/v#{version}/Nib.zip"
   name "Nib"
   desc "Rewrite, translate and dictate text in any app with AI"
   homepage "https://github.com/alshimo/Nib"
 
+  auto_updates true
   depends_on macos: ">= :sonoma"
 
   app "Nib.app"
