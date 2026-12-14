@@ -1,6 +1,6 @@
 cask "nib" do
-  version "0.5.2"
-  sha256 "9cf91d878ab8ee7fa25e1946af46098b1048db0999eca58d2e0486d2a16590d6"
+  version "1.0.1"
+  sha256 "86e2184c150db0d16139aef80dd028e136e6e632e12fe94926f98ebf89c37ea7"
 
   url "https://github.com/alshimo/Nib/releases/download/v#{version}/Nib.zip"
   name "Nib"
